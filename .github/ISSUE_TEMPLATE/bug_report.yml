@@ -1,0 +1,24 @@
+name: Bug report
+description: A link failed, or something else went wrong
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: Include the full command and the complete output.
+      placeholder: |
+        $ reelpull https://...
+        ...
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: reelpull version
+      description: Output of `reelpull --version`
+  - type: input
+    id: platform
+    attributes:
+      label: OS / Python
+      placeholder: Windows 11, Python 3.12 (or "the .exe")

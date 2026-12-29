@@ -1,49 +1,56 @@
+<div align="center">
+
 # userhunt
 
 **Find a username across social sites from your terminal — one command, no API keys, no login.**
 
-[![PyPI version](https://img.shields.io/pypi/v/userhunt.svg)](https://pypi.org/project/userhunt/)
-[![PyPI downloads](https://img.shields.io/pypi/dm/userhunt.svg)](https://pypi.org/project/userhunt/)
-[![Python versions](https://img.shields.io/pypi/pyversions/userhunt.svg)](https://pypi.org/project/userhunt/)
-[![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
+[![Release](https://img.shields.io/github/v/release/apc9nine/userhunt?color=blue&logo=github)](https://github.com/apc9nine/userhunt/releases)
+[![Downloads](https://img.shields.io/github/downloads/apc9nine/userhunt/total?color=2ea44f&logo=github)](https://github.com/apc9nine/userhunt/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/apc9nine/userhunt/tests.yml?branch=main&label=tests)](https://github.com/apc9nine/userhunt/actions)
+[![Python](https://img.shields.io/badge/python-3.9%2B-3776ab?logo=python&logoColor=white)](pyproject.toml)
+[![License](https://img.shields.io/badge/license-MIT-2ea44f)](LICENSE)
+[![Stars](https://img.shields.io/github/stars/apc9nine/userhunt?style=social)](https://github.com/apc9nine/userhunt/stargazers)
+
+[**⬇ Download for Windows**](https://github.com/apc9nine/userhunt/releases/latest) · [Quick start](#quick-start) · [Usage](#usage) · [FAQ](#faq)
+
+</div>
 
 ![userhunt demo](https://raw.githubusercontent.com/apc9nine/userhunt/main/media/demo.gif)
 
 `userhunt` is a tiny command-line **username search / OSINT tool**. Give it a handle and it checks 15 sites in parallel — GitHub, YouTube, Telegram, SoundCloud, Hacker News, Steam, HuggingFace, Docker Hub and more — and prints where the name exists. No API keys, no accounts, no browser.
 
-## Why userhunt
+## Features
 
-- **One command.** `userhunt torvalds` — done in a second or two.
-- **Parallel checks.** All sites are queried concurrently; `--workers` tunes it.
-- **Paste a URL.** `userhunt https://github.com/torvalds` works as well as a bare handle or `@handle`.
-- **Clean signal.** `✓` found, `✗` not found, `?` inconclusive (blocked or timed out) — you never get a false "found" from a captcha page.
-- **Scriptable.** `--json` gives you machine-readable output; `--found-only` trims the noise.
-- **Email mode.** `--email you@example.com` checks whether an address has a Gravatar.
-- **Zero config.** Pure Python + `requests`. Runs on Windows, macOS and Linux.
+| | |
+| --- | --- |
+| **One command** | `userhunt torvalds` — done in a second or two. |
+| **Parallel checks** | All sites are queried concurrently; `--workers` tunes it. |
+| **Paste a URL** | `userhunt https://github.com/torvalds` works as well as a bare handle or `@handle`. |
+| **Clean signal** | `✓` found, `✗` not found, `?` inconclusive (blocked or timed out) — never a false "found" from a captcha page. |
+| **Scriptable** | `--json` gives machine-readable output; `--found-only` trims the noise. |
+| **Email mode** | `--email you@example.com` checks whether an address has a Gravatar. |
+| **Zero config** | Pure Python + `requests`. Runs on Windows, macOS and Linux. |
+| **Windows exe** | No Python? Grab the single-file `.exe` from Releases. |
 
 ## Install
+
+**Windows (no Python needed):** download [`userhunt.exe`](https://github.com/apc9nine/userhunt/releases/latest) and run it from `cmd` or PowerShell:
+
+```powershell
+.\userhunt.exe torvalds
+```
+
+**Any platform with Python 3.9+:**
 
 ```bash
 pip install userhunt
 ```
 
-Or run it without installing:
+or without installing:
 
 ```bash
 pipx install userhunt
 ```
-
-Requires Python 3.9+.
-
-## Windows .exe
-
-No Python? Grab `userhunt.exe` from the [Releases](https://github.com/apc9nine/userhunt/releases) page and run it from `cmd` or PowerShell:
-
-```powershell
-.\userhunt.exe --help
-```
-
-The executable is built by the `build-exe` workflow on every release (PyInstaller, single file).
 
 ## Quick start
 
@@ -153,28 +160,15 @@ No. It only confirms a public profile URL exists at the usual spot for that hand
 The site rate-limited or blocked the request. Rerun, or lower `--workers`.
 
 **Does it work on Windows / macOS / Linux?**
-Yes — pure Python.
+Yes — pure Python, plus a standalone `.exe` for Windows.
 
 ## Keywords
 
 username search · username checker · osint username · find username · username availability · social media search · sherlock alternative · python cli · command line
 
-## Development
+## Contributing
 
-```bash
-git clone https://github.com/apc9nine/userhunt
-cd userhunt
-python -m venv .venv && source .venv/bin/activate
-pip install -e ".[dev]"
-pytest
-```
-
-Build and check a release:
-
-```bash
-python -m build
-twine check dist/*
-```
+Issues and PRs are welcome — see [CONTRIBUTING.md](CONTRIBUTING.md). If userhunt saved you a search, a ⭐ helps other people find it.
 
 ## License
 

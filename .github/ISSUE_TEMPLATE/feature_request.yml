@@ -1,0 +1,11 @@
+name: Feature request
+description: Suggest a flag, platform or improvement
+labels: [enhancement]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would you like?
+      description: What problem does it solve, and how would you use it?
+    validations:
+      required: true
