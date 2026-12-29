@@ -4,11 +4,11 @@ Same flow as reelpull — GitHub + PyPI accounts, ~10 minutes.
 
 ## 0. Replace the placeholders
 
-Metadata assumes the GitHub path `userhunt/userhunt`. Swap it for your username:
+Metadata assumes the GitHub path `apc9nine/userhunt`. Swap it for your username:
 
 ```bash
 cd userhunt
-grep -rl 'userhunt/userhunt' . --exclude-dir=.venv --exclude-dir=.git | xargs sed -i 's#userhunt/userhunt#YOURNAME/userhunt#g'
+grep -rl 'apc9nine/userhunt' . --exclude-dir=.venv --exclude-dir=.git | xargs sed -i 's#apc9nine/userhunt#YOURNAME/userhunt#g'
 ```
 
 Touches `pyproject.toml` (project URLs) and `README.md` (demo GIF + clone URL). The package name itself stays `userhunt`.

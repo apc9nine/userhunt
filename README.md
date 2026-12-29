@@ -7,7 +7,7 @@
 [![Python versions](https://img.shields.io/pypi/pyversions/userhunt.svg)](https://pypi.org/project/userhunt/)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
 
-![userhunt demo](https://raw.githubusercontent.com/userhunt/userhunt/main/media/demo.gif)
+![userhunt demo](https://raw.githubusercontent.com/apc9nine/userhunt/main/media/demo.gif)
 
 `userhunt` is a tiny command-line **username search / OSINT tool**. Give it a handle and it checks 15 sites in parallel — GitHub, YouTube, Telegram, SoundCloud, Hacker News, Steam, HuggingFace, Docker Hub and more — and prints where the name exists. No API keys, no accounts, no browser.
 
@@ -37,7 +37,7 @@ Requires Python 3.9+.
 
 ## Windows .exe
 
-No Python? Grab `userhunt.exe` from the [Releases](https://github.com/userhunt/userhunt/releases) page and run it from `cmd` or PowerShell:
+No Python? Grab `userhunt.exe` from the [Releases](https://github.com/apc9nine/userhunt/releases) page and run it from `cmd` or PowerShell:
 
 ```powershell
 .\userhunt.exe --help
@@ -162,7 +162,7 @@ username search · username checker · osint username · find username · userna
 ## Development
 
 ```bash
-git clone https://github.com/userhunt/userhunt
+git clone https://github.com/apc9nine/userhunt
 cd userhunt
 python -m venv .venv && source .venv/bin/activate
 pip install -e ".[dev]"

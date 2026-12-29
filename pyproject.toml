@@ -48,10 +48,10 @@ dev = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/userhunt/userhunt"
-Repository = "https://github.com/userhunt/userhunt"
-Issues = "https://github.com/userhunt/userhunt/issues"
-Changelog = "https://github.com/userhunt/userhunt/blob/main/CHANGELOG.md"
+Homepage = "https://github.com/apc9nine/userhunt"
+Repository = "https://github.com/apc9nine/userhunt"
+Issues = "https://github.com/apc9nine/userhunt/issues"
+Changelog = "https://github.com/apc9nine/userhunt/blob/main/CHANGELOG.md"
 
 [project.scripts]
 userhunt = "userhunt.cli:main"
