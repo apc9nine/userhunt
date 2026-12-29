@@ -74,11 +74,22 @@ def build_parser() -> argparse.ArgumentParser:
     return p
 
 
+def _encodes(ch: str) -> bool:
+    """True when the current stdout encoding can represent *ch*."""
+    enc = getattr(sys.stdout, "encoding", None) or "utf-8"
+    try:
+        ch.encode(enc)
+        return True
+    except (UnicodeEncodeError, LookupError):
+        return False
+
+
 def _symbol(found: Optional[bool], style: _Style) -> str:
+    ok, no = ("✓", "✗") if _encodes("✓") else ("+", "x")
     if found is True:
-        return style.green("✓")
+        return style.green(ok)
     if found is False:
-        return style.red("✗")
+        return style.red(no)
     return style.yellow("?")
 
 
@@ -87,7 +98,8 @@ def _render(results: list[Result], username: str, style: _Style, found_only: boo
     hits = sum(1 for r in results if r.found is True)
     width = max((len(r.site) for r in results), default=0)
 
-    print(style.bold(f"{username}") + style.dim(f"  —  {hits}/{len(results)} sites"))
+    dash = "—" if _encodes("—") else "-"
+    print(style.bold(f"{username}") + style.dim(f"  {dash}  {hits}/{len(results)} sites"))
     for r in shown:
         print(f"  {_symbol(r.found, style)} {r.site:<{width}}  {style.dim(r.url)}")
     if found_only and not shown:
@@ -115,6 +127,11 @@ def _email_mode(addr: str, style: _Style, as_json: bool) -> int:
 def main(argv: Optional[Iterable[str]] = None) -> int:
     parser = build_parser()
     args = parser.parse_args(list(argv) if argv is not None else None)
+    for stream in (sys.stdout, sys.stderr):
+        try:
+            stream.reconfigure(errors="replace")
+        except (AttributeError, ValueError):
+            pass
     style = _Style(enabled=sys.stdout.isatty())
 
     if args.list_sites:

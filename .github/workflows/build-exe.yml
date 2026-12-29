@@ -1,0 +1,30 @@
+name: build-exe
+
+on:
+  release:
+    types: [published]
+  workflow_dispatch:
+
+jobs:
+  windows:
+    runs-on: windows-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install build dependencies
+        run: pip install pyinstaller requests
+      - name: Build userhunt.exe
+        run: pyinstaller --noconfirm --onefile --console --name userhunt --paths src --distpath dist-exe exe/userhunt_exe.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: userhunt-windows-exe
+          path: dist-exe/userhunt.exe
+      - name: Attach to release
+        if: github.event_name == 'release'
+        uses: softprops/action-gh-release@v2
+        with:
+          files: dist-exe/userhunt.exe

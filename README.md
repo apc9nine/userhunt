@@ -35,6 +35,16 @@ pipx install userhunt
 
 Requires Python 3.9+.
 
+## Windows .exe
+
+No Python? Grab `userhunt.exe` from the [Releases](https://github.com/userhunt/userhunt/releases) page and run it from `cmd` or PowerShell:
+
+```powershell
+.\userhunt.exe --help
+```
+
+The executable is built by the `build-exe` workflow on every release (PyInstaller, single file).
+
 ## Quick start
 
 ```bash
