@@ -4,6 +4,7 @@
 
 **Find a username across social sites from your terminal — one command, no API keys, no login.**
 
+[![PyPI](https://img.shields.io/pypi/v/userhunt?color=blue&logo=pypi&logoColor=white)](https://pypi.org/project/userhunt/)
 [![Release](https://img.shields.io/github/v/release/apc9nine/userhunt?color=blue&logo=github)](https://github.com/apc9nine/userhunt/releases)
 [![Downloads](https://img.shields.io/github/downloads/apc9nine/userhunt/total?color=2ea44f&logo=github)](https://github.com/apc9nine/userhunt/releases)
 [![Tests](https://img.shields.io/github/actions/workflow/status/apc9nine/userhunt/tests.yml?branch=main&label=tests)](https://github.com/apc9nine/userhunt/actions)
