@@ -11,7 +11,7 @@
 [![License](https://img.shields.io/badge/license-MIT-2ea44f)](LICENSE)
 [![Stars](https://img.shields.io/github/stars/apc9nine/userhunt?style=social)](https://github.com/apc9nine/userhunt/stargazers)
 
-[**⬇ Download for Windows**](https://github.com/apc9nine/userhunt/releases/latest) · [Quick start](#quick-start) · [Usage](#usage) · [FAQ](#faq)
+[**⬇ Download userhunt.exe**](https://github.com/apc9nine/userhunt/releases/latest/download/userhunt.exe) · [Quick start](#quick-start) · [Usage](#usage) · [FAQ](#faq)
 
 </div>
 
@@ -34,7 +34,7 @@
 
 ## Install
 
-**Windows (no Python needed):** download [`userhunt.exe`](https://github.com/apc9nine/userhunt/releases/latest) and run it from `cmd` or PowerShell:
+**Windows (no Python needed):** download [`userhunt.exe`](https://github.com/apc9nine/userhunt/releases/latest/download/userhunt.exe) and run it from `cmd` or PowerShell:
 
 ```powershell
 .\userhunt.exe torvalds
@@ -169,6 +169,10 @@ username search · username checker · osint username · find username · userna
 ## Contributing
 
 Issues and PRs are welcome — see [CONTRIBUTING.md](CONTRIBUTING.md). If userhunt saved you a search, a ⭐ helps other people find it.
+
+## Related
+
+**More from the same toolbox:** [reelpull](https://github.com/apc9nine/reelpull) — download Instagram Reels, TikTok videos and YouTube Shorts from the terminal.
 
 ## License
 
