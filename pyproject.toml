@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "userhunt"
-version = "0.1.1"
+version = "0.1.2"
 description = "Find a username across 15+ social sites from the terminal — one command, no API keys, no login."
 readme = "README.md"
 requires-python = ">=3.9"
